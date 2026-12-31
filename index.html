@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Muhammad Daffa Al-ghozy — @mr.alghozy</title>
+  <meta name="description" content="Portofolio link-in-bio resmi Muhammad Daffa Al-ghozy (@mr.alghozy), Entrepreneur." />
+  <meta name="theme-color" content="#111218" />
+
+  <!-- Open Graph / Social Share Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Muhammad Daffa Al-ghozy — @mr.alghozy" />
+  <meta property="og:description" content="Entrepreneur • Terhubung langsung melalui WhatsApp, Instagram, dan kolaborasi bisnis." />
+  <meta property="og:image" content="./profile.png" />
+
+  <!-- Favicon SVG -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23111218'/%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23818cf8'/%3E%3Cstop offset='100%25' stop-color='%23c084fc'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='28' fill='url(%23g)'%3EDA%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Serif Condensed + Sans-serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <main class="page-shell" id="app">
+    <!-- 1. Kartu ID Bergantung pada Lanyard (3D Flip + Spring Drag) -->
+    <section class="lanyard-stage reveal" id="lanyardStage" aria-label="Kartu identitas profil">
+      <div class="lanyard-anchor" id="lanyardAnchor" aria-hidden="true">
+        <div class="lanyard-strap" id="lanyardStrap"></div>
+      </div>
+
+      <div class="lanyard-pendulum" id="lanyardPendulum">
+        <div class="lanyard-clip" aria-hidden="true">
+          <div class="clip-ring"></div>
+          <div class="clip-body"></div>
+        </div>
+
+        <article
+          class="id-card"
+          id="idCard"
+          role="button"
+          tabindex="0"
+          aria-pressed="false"
+          aria-label="Kartu profil Muhammad Daffa Al-ghozy. Ketuk untuk membalik kartu, atau tarik ke bawah."
+        >
+          <div class="id-card-inner" id="idCardInner">
+            <!-- SISI DEPAN -->
+            <div class="id-face id-face-front">
+              <div class="id-card-pattern" aria-hidden="true"></div>
+              <div class="id-card-sheen" aria-hidden="true"></div>
+
+              <div class="id-card-top">
+                <svg class="id-star" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                  <path d="M16 1v30M1 16h30M5.4 5.4l21.2 21.2M26.6 5.4L5.4 26.6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                </svg>
+                <svg class="id-nfc" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                  <path d="M8 10.5c2 2.2 2 4.8 0 7M12.5 7.5c3.8 4 3.8 9 0 13M17 4.5c5.5 5.8 5.5 13.2 0 19" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+                </svg>
+              </div>
+
+              <div class="id-card-info">
+                <h1 class="id-name" id="profileName"></h1>
+                <p class="id-username" id="profileUsername"></p>
+                <div class="id-barcode" id="profileBarcode" aria-hidden="true"></div>
+              </div>
+
+              <!-- Cutout Portrait tanpa bingkai kotak -->
+              <div class="id-cutout-wrap" id="photoFrame">
+                <img id="profilePhoto" class="id-cutout-img" src="" alt="" />
+                <div class="id-photo-fallback" id="photoFallback" hidden aria-hidden="true">
+                  <span class="fallback-monogram" id="fallbackInitials">DA</span>
+                  <span class="fallback-caption">Entrepreneur</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- SISI BELAKANG -->
+            <div class="id-face id-face-back" aria-hidden="true">
+              <div class="id-back-stripe"></div>
+              <div class="id-card-sheen" aria-hidden="true"></div>
+
+              <div class="id-back-content">
+                <div class="id-back-head">
+                  <span class="id-back-label">DIGITAL PASS</span>
+                  <svg class="id-back-star" viewBox="0 0 32 32" fill="none">
+                    <path d="M16 2v28M2 16h28M6.1 6.1l19.8 19.8M25.9 6.1L6.1 25.9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </div>
+
+                <div class="id-back-main">
+                  <p class="id-back-role" id="backRole">Entrepreneur</p>
+                  <p class="id-back-name" id="backName">Muhammad Daffa Al-ghozy</p>
+                  <p class="id-back-handle" id="backHandle">@mr.alghozy</p>
+                </div>
+
+                <div class="id-back-meta">
+                  <div>
+                    <span class="meta-k">PASS ID</span>
+                    <span class="meta-v" id="backPassId">MR-ALGHOZY-2026</span>
+                  </div>
+                  <div>
+                    <span class="meta-k">STATUS</span>
+                    <span class="meta-v is-live">● Open for Collab</span>
+                  </div>
+                  <span class="id-flip-hint">Ketuk ↻</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 2. Tombol Kontak WhatsApp -->
+    <section class="section-block reveal" id="whatsappSection" hidden aria-label="Kontak WhatsApp"></section>
+
+    <!-- 3. Deretan Statistik Sosial Media -->
+    <section class="section-block reveal" id="socialsSection" hidden aria-label="Statistik media sosial"></section>
+
+    <!-- 4. Grid 2x2 Proyek & Layanan -->
+    <section class="section-block reveal" id="projectsSection" hidden aria-label="Daftar proyek dan layanan"></section>
+
+    <!-- 5. Baris Lebar Website Lain (otomatis tersembunyi jika kosong) -->
+    <section class="section-block reveal" id="websitesSection" hidden aria-label="Tautan website lainnya"></section>
+
+    <!-- 6. Footer -->
+    <footer class="site-footer reveal" id="siteFooter"></footer>
+  </main>
+
+  <script src="./data.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
